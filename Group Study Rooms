@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Best Group Study Rooms</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        .disclosure {
+            background-color: #e5e5e5;
+            text-align: center;
+            padding: 12px;
+            font-size: 13px;
+            color: #444;
+        }
+
+        header {
+            background-color: #1d3557;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 36px;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+            text-align: center;
+        }
+
+        main h2 {
+            color: #1d3557;
+        }
+
+        footer {
+            background-color: #1d3557;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        footer .disclosure {
+            background-color: transparent;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Disclosure at the top -->
+    <div class="disclosure">
+        This is a fictional website created for educational purposes as part of MKTG:4400 at the University of Iowa. It is not a real business.
+    </div>
+
+    <!-- Website Header -->
+    <header>
+        <h1>Best Group Study Rooms</h1>
+        <p>Find the perfect place to study together in Iowa City.</p>
+    </header>
+
+    <!-- Main Website Content -->
+    <main>
+        <h2>Find Your Next Group Study Spot</h2>
+        <p>
+            Looking for a comfortable place to meet with classmates,
+            work on group projects, or prepare for exams? Explore
+            some of the best group study spaces around Iowa City.
+        </p>
+    </main>
+
+    <!-- Disclosure at the bottom -->
+    <footer>
+        <div class="disclosure">
+            This is a fictional website created for educational purposes as part of MKTG:4400 at the University of Iowa. It is not a real business.
+        </div>
+    </footer>
+
+</body>
+</html>
